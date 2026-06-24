@@ -1,0 +1,144 @@
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Medium.eot');
+    src: local('Cream Medium'), local('Cream-Medium'),
+        url('Cream-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Medium.woff2') format('woff2'),
+        url('Cream-Medium.woff') format('woff'),
+        url('Cream-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-HeavyItalic.eot');
+    src: local('Cream Heavy Italic'), local('Cream-HeavyItalic'),
+        url('Cream-HeavyItalic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-HeavyItalic.woff2') format('woff2'),
+        url('Cream-HeavyItalic.woff') format('woff'),
+        url('Cream-HeavyItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Light.eot');
+    src: local('Cream Light'), local('Cream-Light'),
+        url('Cream-Light.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Light.woff2') format('woff2'),
+        url('Cream-Light.woff') format('woff'),
+        url('Cream-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Black.eot');
+    src: local('Cream Black'), local('Cream-Black'),
+        url('Cream-Black.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Black.woff2') format('woff2'),
+        url('Cream-Black.woff') format('woff'),
+        url('Cream-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-BoldItalic.eot');
+    src: local('Cream Bold Italic'), local('Cream-BoldItalic'),
+        url('Cream-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-BoldItalic.woff2') format('woff2'),
+        url('Cream-BoldItalic.woff') format('woff'),
+        url('Cream-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Bold.eot');
+    src: local('Cream Bold'), local('Cream-Bold'),
+        url('Cream-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Bold.woff2') format('woff2'),
+        url('Cream-Bold.woff') format('woff'),
+        url('Cream-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-BlackItalic.eot');
+    src: local('Cream Black Italic'), local('Cream-BlackItalic'),
+        url('Cream-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-BlackItalic.woff2') format('woff2'),
+        url('Cream-BlackItalic.woff') format('woff'),
+        url('Cream-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-LightItalic.eot');
+    src: local('Cream Light Italic'), local('Cream-LightItalic'),
+        url('Cream-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-LightItalic.woff2') format('woff2'),
+        url('Cream-LightItalic.woff') format('woff'),
+        url('Cream-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Regular.eot');
+    src: local('Cream'), local('Cream-Regular'),
+        url('Cream-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Regular.woff2') format('woff2'),
+        url('Cream-Regular.woff') format('woff'),
+        url('Cream-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Italic.eot');
+    src: local('Cream Italic'), local('Cream-Italic'),
+        url('Cream-Italic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Italic.woff2') format('woff2'),
+        url('Cream-Italic.woff') format('woff'),
+        url('Cream-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-Heavy.eot');
+    src: local('Cream Heavy'), local('Cream-Heavy'),
+        url('Cream-Heavy.eot?#iefix') format('embedded-opentype'),
+        url('Cream-Heavy.woff2') format('woff2'),
+        url('Cream-Heavy.woff') format('woff'),
+        url('Cream-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cream';
+    src: url('Cream-MediumItalic.eot');
+    src: local('Cream Medium Italic'), local('Cream-MediumItalic'),
+        url('Cream-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('Cream-MediumItalic.woff2') format('woff2'),
+        url('Cream-MediumItalic.woff') format('woff'),
+        url('Cream-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+

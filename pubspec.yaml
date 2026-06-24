@@ -1,0 +1,119 @@
+name: ezzalarab
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.5.0+21
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.4.0
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+  syncfusion_flutter_pdfviewer:
+  dio: ^5.8.0+1
+  logger: ^2.5.0
+  get_it: ^8.0.3
+  page_transition: ^2.2.1
+  toastification: ^3.0.2
+  flutter_localizations:
+    sdk: flutter
+  permission_handler: ^12.0.0+1
+  firebase_messaging: ^15.2.6
+  flutter_local_notifications: ^19.2.1
+  rename: ^3.1.0
+  bloc: ^9.0.0
+  connectivity_plus: ^6.1.4
+  flutter_bloc: ^9.1.1
+  svg_flutter: ^0.0.1
+  flutter_svg: ^2.1.0
+  shimmer: ^3.0.0
+  carousel_slider: ^5.1.1
+  google_maps_flutter: ^2.12.3
+  intl_phone_number_input: ^0.7.4
+  file_picker: ^10.2.0
+  url_launcher: ^6.3.1
+  flutter_zoom_drawer: ^3.2.0
+  sign_in_with_apple: ^7.0.1
+  google_sign_in: ^7.1.1
+  flutter_facebook_auth: ^7.1.2
+  geolocator: ^14.0.2
+  flutter_rating: ^2.0.2
+  intl:
+  geocoding: ^4.0.0
+  flutter_otp_text_field: ^1.5.1+1
+  step_progress_indicator: ^1.0.2
+  share_plus: ^12.0.1
+  map_launcher:
+  flutter_cache_manager: ^3.4.0
+  animate_do: ^3.3.4
+  #uni_links5: ^0.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/images/launch1.png"
+
+flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/svg/
+    - assets/svg/paymethod/
+    - assets/svg/services/
+    - assets/svg/locations/
+    - assets/test/res1.svg
+    - assets/test/
+    - assets/fonts/cairo/
+    - assets/fonts/ibm_arabic/
+    - lang/ar.json
+    - lang/en.json
+
+  fonts:
+    - family: IBMArabic
+      fonts:
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-Light.ttf
+          weight: 300
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-Regular.ttf
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ibm_arabic/IBMPlexSansArabic-Thin.ttf
+          weight: 400
+
+    - family: Cream
+      fonts:
+        - asset: assets/fonts/cream/Cream-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/cream/Cream-Italic.ttf
+        - asset: assets/fonts/cream/Cream-Light.ttf
+          weight: 300
+        - asset: assets/fonts/cream/Cream-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/cream/Cream-Regular.ttf
+        - asset: assets/fonts/cream/Cream-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/cream/Cream-Light.ttf
+          weight: 100
+
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

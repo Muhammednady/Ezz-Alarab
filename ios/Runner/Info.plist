@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>Ezzalarab</string>
+
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+
+    <key>CFBundleName</key>
+    <string>ezzalarab</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+
+    <key>CFBundleSignature</key>
+    <string>????</string>
+
+    <!-- ✅ URL Schemes -->
+    <key>CFBundleURLTypes</key>
+    <array>
+
+        <!-- Facebook Login -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>facebook</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>fb1720190161807856</string>
+            </array>
+        </dict>
+
+        <!-- Google Sign In -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>google</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>com.googleusercontent.apps.10824520832-8ucgb60nke5sgkjbgpd3scnmkjshj4jg</string>
+            </array>
+        </dict>
+
+        <!-- App Deep Link -->
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>ezzalarabs.com</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>ezzalarab</string>
+            </array>
+        </dict>
+
+            <!-- Apple Sign In -->
+    <dict>
+        <key>CFBundleURLName</key>
+        <string>apple</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>com.ezzelarabs.ezzalarabapp</string>
+        </array>
+    </dict>
+
+    </array>
+
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+
+    <!-- ✅ Facebook Config -->
+    <key>FacebookAppID</key>
+    <string>1720190161807856</string>
+
+    <key>FacebookAutoLogAppEventsEnabled</key>
+    <true/>
+
+    <key>FacebookClientToken</key>
+    <string>ee986b78b01647cdf99b33e10f4ade1a</string>
+
+    <key>FacebookDisplayName</key>
+    <string>ezzalarab</string>
+
+    <!-- ✅ Flutter Deep Linking -->
+    <key>FlutterDeepLinkingEnabled</key>
+    <true/>
+
+    <!-- ✅ Branch / Universal Links -->
+    <key>AssociatedDomains</key>
+    <array>
+        <string>applinks:ezzalarabs.com</string>
+    </array>
+
+    <!-- ✅ LSApplicationQueriesSchemes -->
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>fbapi</string>
+        <string>fb-messenger-share-api</string>
+        <string>fbauth2</string>
+        <string>fbshareextension</string>
+    </array>
+
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <!-- Permissions -->
+    <key>NSCameraUsageDescription</key>
+    <string>This app requires access to your camera to allow you to take photos and videos.</string>
+
+    <key>NSFaceIDUsageDescription</key>
+    <string>Used for Apple Sign In</string>
+
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>This app uses the local network to enable real-time features and connectivity checks.</string>
+
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Ezzalarab uses your location to continuously show you nearby services and businesses — for example, to keep a map of salons and restaurants near you updated even while you switch between apps.</string>
+
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Ezzalarab uses your location while you use the app to show you nearby services — for example, to display salons, restaurants, and lawyers within a few kilometers of where you are right now.</string>
+
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app requires access to your microphone for recording audio or video features.</string>
+
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>This app requires permission to save photos to your library.</string>
+
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>This app requires access to your photo library so you can select and upload photos.</string>
+
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+
+    <key>UIStatusBarHidden</key>
+    <true/>
+
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+
+</dict>
+</plist>
